@@ -28,4 +28,4 @@ Cache Hunter is an Android application that allows users to discover and explore
 <img width="3045" height="2078" alt="Cache_Hunter_Image" src="https://github.com/user-attachments/assets/c01d8094-7ad3-4460-b7c7-895fad8eaf48" />
 
 ## 📄 Notes
-This project was developed as part of a Mobile Computing & Applications course.
+This project was developed as part of a CS498: Mobile Computing & Applications course (University of Cyprus - Fall 2025.
