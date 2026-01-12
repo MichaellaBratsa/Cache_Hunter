@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/about_app_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CacheHunter"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/about_app_subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EPL498 – Mobile Application Development"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:paddingBottom="24dp" />
+
+        <!-- Section: Goal -->
+        <TextView
+            android:id="@+id/about_section_goal_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our Goal"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/about_section_goal_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CacheHunter was created as part of the EPL498 course, aiming to help students integrate REST APIs and Cloud Firestore into a complete Android application."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:paddingBottom="20dp" />
+
+        <!-- Section: Description -->
+        <TextView
+            android:id="@+id/about_section_description_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="What is CacheHunter?"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/about_section_description_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CacheHunter allows users to discover nearby GeoCaches, view cache details, and navigate through a user-friendly interface. Additional features include map viewing, search functionality, and cache details with images."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:paddingBottom="20dp" />
+
+        <!-- Section: Technologies -->
+        <TextView
+            android:id="@+id/about_section_tech_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Technologies Used"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/about_section_tech_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Firebase Cloud Firestore\n• OKAPI REST API (OpenCaching)\n• Picasso Image Loader\n• FusedLocationProviderClient\n• Android Navigation Component\n• Material Design UI"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:paddingBottom="20dp" />
+
+        <!-- Section: Contact -->
+        <TextView
+            android:id="@+id/about_section_contact_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contact"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/about_section_contact_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="For any questions about the app or the project, feel free to reach out using your UCY email address."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:paddingBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>

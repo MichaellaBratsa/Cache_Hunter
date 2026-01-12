@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630317049997",
+    "project_id": "cachehun",
+    "storage_bucket": "cachehun.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630317049997:android:72fe7e1dfcadc089c1dac4",
+        "android_client_info": {
+          "package_name": "com.mbrats01.cachehunter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

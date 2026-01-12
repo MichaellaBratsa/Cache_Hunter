@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_home">
+
+    <!-- HOME -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.mbrats01.cachehunter.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_nav_home_to_cacheViewInfoFragment"
+            app:destination="@id/cacheViewInfoFragment" />
+    </fragment>
+
+    <!-- CACHE INFO -->
+    <fragment
+        android:id="@+id/cacheViewInfoFragment"
+        android:name="com.mbrats01.cachehunter.cache.CacheFragment"
+        android:label="Cache Info"
+        tools:layout="@layout/fragment_cache">
+
+        <argument android:name="code" app:argType="string" />
+        <argument android:name="name" app:argType="string" />
+        <argument android:name="location" app:argType="string" />
+        <argument android:name="type" app:argType="string" />
+        <argument android:name="status" app:argType="string" />
+        <argument android:name="difficulty" app:argType="integer" />
+        <argument android:name="terrain" app:argType="float" />
+        <argument android:name="ownerUsername" app:argType="string" />
+        <argument android:name="description" app:argType="string" />
+        <argument android:name="hint" app:argType="string" />
+        <argument android:name="imageUrl" app:argType="string" />
+
+    </fragment>
+
+    <!-- SETTINGS -->
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.mbrats01.cachehunter.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <!-- ABOUT US -->
+    <fragment
+        android:id="@+id/nav_about_us"
+        android:name="com.mbrats01.cachehunter.about_us.AboutUsFragment"
+        android:label="About Us"
+        tools:layout="@layout/fragment_about_us" />
+
+    <!-- MAP -->
+    <fragment
+        android:id="@+id/nav_map"
+        android:name="com.mbrats01.cachehunter.map.MapFragment"
+        android:label="Map"
+        tools:layout="@layout/fragment_map" />
+
+</navigation>
